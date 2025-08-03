@@ -1,0 +1,27 @@
+{
+    "name":"Rajolu Gowtham",
+    "email":"gowthamrajolu@gmail.com",
+    "github":"https://github.com/gowtham-rajolu",
+    "linkedin":"https://www.linkedin.com/in/gowtham-rajolu-242218218/overlay/about-this-profile/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BwSgNoTg%2BSuaNHIECSx8GLA%3D%3D",
+    "youtube":"https://www.youtube.com/@gowtham_nani_",
+    "instagram":"https://www.instagram.com/_._gowtham_nani_._/?igsh=bDZ3OW02Nml1M2xn#",
+    "roles":["Frontend Developer","Backend Developer","Full Stack Developer","Designer", "Ethical Hacker","AI Engineer","and more..."],
+    "projects": [
+    {
+  "title": "Currency Converter Web App",
+  "description": "A responsive web application that allows users to convert amounts between different currencies using real-time exchange rates. It fetches live data from a public currency exchange API and performs instant conversion based on user-selected currencies and input amount. The app is built using HTML, CSS, and JavaScript and showcases skills in API integration, responsive UI design, and async programming.",
+  "link": "https://github.com/gowtham-rajolu/currency-converter",  
+  "image": "https://cdn-icons-png.flaticon.com/512/3643/3643225.png" 
+},
+{
+  "title": "My Blog Web App",
+  "description": "A dynamic blog application developed using pure HTML, CSS, and JavaScript. It allows users to create, edit, and delete blog posts, with all content stored in the browser’s localStorage. The app features a modern UI with smooth animations and responsive design, enabling seamless post publishing without any backend.",
+  "link": "https://github.com/gowtham-rajolu/blog", 
+  "image": "https://user-images.githubusercontent.com/placeholder/blog_demo.png"
+}
+
+
+
+  ],
+ "about": "I'm Lakshmi Pallavi — a creative and detail-oriented UI/UX Designer and Front-End Developer. I specialize in crafting engaging, user-friendly digital experiences with a strong focus on clean design and intuitive interaction. Using Figma, I bring ideas to life through wireframes, prototypes, and pixel-perfect designs that are both functional and visually appealing. \n\nMy work blends aesthetics with usability, and I love translating beautiful designs into responsive web interfaces using HTML, CSS, JavaScript, React, and Tailwind CSS. From design thinking to code execution, I take pride in delivering seamless user journeys. Let's build something beautiful and usable together."
+}
